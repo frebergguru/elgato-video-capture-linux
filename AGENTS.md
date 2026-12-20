@@ -52,6 +52,6 @@ elgato-record -t 2h      # record without a display
 - **Words:** never use the Norwegian word «ærlig» in anything written in the owner's name.
 - **Privacy:** never put the owner's name or e-mail address in a User-Agent or any request to an outside service; use a generic User-Agent. Secrets and test-account files are never printed, copied or committed.
 - **Texts for the owner or sent in the owner's name:** everything in writing. No phone numbers or "call me" in letters; ask for written replies.
-- **Writing for the owner:** short sentences, bullet lists, bold lead-ins (the owner has slight dyslexia).
+- **Writing for the owner:** short sentences, bullet lists, bold lead-ins.
 - **Clean builds:** clean the build tree (old outputs and intermediate folders for that target) before every build that someone will run or test, and check that what you hand over is fresh, the expected version and the right variant. Never remove anything the build does not recreate (keystores, downloaded SDKs, third_party/).
 - **Databases:** never write directly to a live database and never point a test suite at one. Live changes go only through owner-approved migrations and the project's scripts. One connection per script, no tight query loops.
