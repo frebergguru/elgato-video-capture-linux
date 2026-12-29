@@ -47,6 +47,7 @@ elgato-record -t 2h      # record without a display
 
 ## Shared rules (all of the owner's projects)
 
+- **Do it now:** do what is asked for now. Do not move it to later, to the next release or to TODO.md unless the request says so; writing it in TODO.md is not doing it. If something really stops it, say so at once, in the first line of the reply, with the reason and one question. A guess about battery, time, cost or risk is not a reason: ask. A reported fault is a request to fix it. This lifts no other rule. Before saying "done", go through everything that was asked for and list first what is not done.
 - **Git:** commit after each logical step and push straight after every commit.
 - **No long dashes,** in any language: no em dash (U+2014), en dash (U+2013), figure dash (U+2012) or horizontal bar (U+2015). This covers code comments, commit messages, docs, game and UI text, letters and chat. Use a comma, colon, full stop or brackets instead, an ordinary hyphen (-) in compound words, and "to" / «til» or a hyphen in ranges (1990-1995). Only text that must match a real source exactly (real program output, a quoted title) keeps its dashes.
 - **Words:** never use the Norwegian word «ærlig» in anything written in the owner's name.
